@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mood Book Suggester</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Elegant serif + readable sans -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="background-texture"></div>
+
+  <div class="container">
+    <div class="header">
+      <h1>📚✨ Mood-Based Book Suggester</h1>
+      <p>Discover your perfect book companion based on your current mood!</p>
+    </div>
+
+    <div class="mood-selector">
+      <label for="moodSelect">What’s your mood today?</label>
+      <select id="moodSelect">
+        <option value="">— Choose your mood —</option>
+        <option value="spiritual">🕌 Spiritual & Reflective</option>
+        <option value="romantic">💕 Romantic & Loving</option>
+        <option value="motivated">💪 Motivated & Ambitious</option>
+        <option value="adventurous">🌍 Adventurous & Curious</option>
+        <option value="peaceful">🌸 Peaceful & Calm</option>
+        <option value="emotional">😢 Emotional & Thoughtful</option>
+        <option value="inspiring">⭐ Inspiring & Uplifting</option>
+      </select>
+    </div>
+
+    <button id="suggestBtn" class="suggest-btn">
+      <span>Find My Perfect Book</span>
+    </button>
+
+    <div id="bookResult" class="book-card">
+      <div class="book-image-container">
+        <img id="bookCover" src="" alt="Book cover" loading="lazy" />
+        <div class="book-shine"></div>
+      </div>
+      <div class="book-info">
+        <h2 id="bookTitle"></h2>
+        <h3 id="bookAuthor"></h3>
+        <p id="bookDescription"></p>
+        <div class="book-tags" id="bookTags"></div>
+        <a id="bookLink" href="" target="_blank" class="more-info-btn">
+          📖 Learn More
+        </a>
+      </div>
+    </div>
+
+    <div class="footer">
+      <p>✨ Find joy in every page ✨</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
